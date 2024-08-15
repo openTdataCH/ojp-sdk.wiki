@@ -36,4 +36,6 @@ OPS
 # Issue handling
 * Everybody is welcome to raise a ticket
 * A ticket needs to be assigned to the project [OJP 2.0 Backend Issues](https://github.com/orgs/openTdataCH/projects/11)
+* Be sure to be as informative as possible, provide a sample request/response
+* Be sure to close the ticket https://github.com/orgs/openTdataCH/projects/11/views/1?filterQuery=label%3ABug%2CFeature%2CQuestion%2COPS+
 * Please set the labels as desribed here: 
