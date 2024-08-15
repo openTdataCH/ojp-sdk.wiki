@@ -1,8 +1,19 @@
 # Meetings
 
 ## Weekly OJP 2.0 Mobile SDK Sync
-### Lead: Reto → Support Andreas
+### Lead
+* Reto → Support Andreas
 ### Teilnehmer:
+* [Deniz (BLS)](https://github.com/deka91)
+* [Terence (BLS)](https://github.com/terencebls)
+* [Michael (BLS)](https://github.com/michaelruppen)
+* [Reto (BLS)](https://github.com/r3to)
+* [Vasile (SKI+)](https://github.com/vasile)
+* [Andreas (SKI+)](https://github.com/AndreasAtSBB)
+
+tobiaszurbriggen - Overview
+GitHub is where tobiaszurbriggen builds software.
+ 
 * Terence (BLS)
 * Reto (BLS)
 * Deniz (BLS)
