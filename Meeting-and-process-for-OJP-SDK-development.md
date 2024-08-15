@@ -3,14 +3,16 @@
 ## Weekly OJP 2.0 Mobile SDK Sync
 ### Lead: Reto → Support Andreas
 ### Teilnehmer:
-* Terence (BLS AG)](https://confluence.sbb.ch/display/~e539539)
-[Lehnherr Reto (BLS AG)](https://confluence.sbb.ch/display/~e560431)
-Kalem Deniz
-Ruppen Michael
-[Cotovanu Vasile (IT-PTR-EXT - Extern)](https://confluence.sbb.ch/display/~ue85555)
-[Odermatt Thomas (IT-PTR-EXT - Extern)](https://confluence.sbb.ch/display/~e523157) 
+* Terence (BLS)
+* Reto (BLS)
+* Deniz (BLS)
+* Michael (BLS)
+* Vasile (SKI+)
+* Thomas (Mentz)
 Optional
-[Meng Flurin (BLS AG)](https://confluence.sbb.ch/display/~e563949) 
+* https://github.com/Flurin-BLSFlurin (BLS AG)](https://confluence.sbb.ch/display/~e563949) 
+@Flurin-BLS
+@flurin-bls
 Input:
 Bugs
 OPS
@@ -28,14 +30,23 @@ OPS
 [Board](https://github.com/orgs/openTdataCH/projects/11/views/1?filterQuery=label%3ABug%2CFeature%2CQuestion%2COPS+)
 
 # Process
+
 * Feature Planning and priorization is taking place in the SKI+ Bi-Weekly meeting
 * Topics around implementation, bug resolution and technical impediments are discussed in the 'Weekly OJP 2.0 Mobile SDK Sync'
 * The sprints in the Git Hub Baord are planned between SKI+ and Mentz (2 weeks)
 
+## Which tool for which purpose?
 
-# Issue handling
+* Public Git Hub Board and Wiki: Everything that can be shared publicly.
+* SBB Confluence OJP: Anything sensitive or confidential.
+
+
+## Issue handling
 * Everybody is welcome to raise a ticket
 * A ticket needs to be assigned to the project [OJP 2.0 Backend Issues](https://github.com/orgs/openTdataCH/projects/11)
+* Assignee: Takes the lead and ensures status updates.
+* Reporter: The topic owner, responsible for closing the ticket upon completion.
 * Be sure to be as informative as possible, provide a sample request/response
-* Be sure to close the ticket https://github.com/orgs/openTdataCH/projects/11/views/1?filterQuery=label%3ABug%2CFeature%2CQuestion%2COPS+
-* Please set the labels as desribed here: 
+* [Be sure to close YOUR](https://github.com/openTdataCH/ojp-sdk/issues/created_by/@me)
+* Please set the labels as desribed [here](https://github.com/openTdataCH/ojp-sdk/issues/labels)
+* "Decision-needed" --> will be discussed at the next Bi-Weekly call: Decisions are documented within the ticket, then the label is removed.
