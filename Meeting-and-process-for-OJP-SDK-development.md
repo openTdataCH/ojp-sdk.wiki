@@ -10,24 +10,27 @@
 * Vasile (SKI+)
 * Thomas (Mentz)
 Optional
-* https://github.com/Flurin-BLSFlurin (BLS AG)](https://confluence.sbb.ch/display/~e563949) 
-@Flurin-BLS
-@flurin-bls
-Input:
-Bugs
-OPS
-Questions (auch konzeptionell)
-Ziel / Output:
-Klärung der Fragen
-gemeinsames Verständnis der Bugs
-Wissen wer was als nächstes macht → Action Items → klare Assignees in GitHub Board oder Confluence Meeting Notes, Assignee: Die Person die im Lead ist, Reporter = Themen Owner
-GitHub Label:
-Question
-Bug
-Feature
-OPS
-[Issues](https://github.com/openTdataCH/ojp-sdk/issues?q=is%3Aopen+label%3ABug%2CFeature%2CQuestion%2COPS) / [MyIssues](https://github.com/openTdataCH/ojp-sdk/issues?q=author%3A%40me+)
-[Board](https://github.com/orgs/openTdataCH/projects/11/views/1?filterQuery=label%3ABug%2CFeature%2CQuestion%2COPS+)
+* [Flurin](https://github.com/Flurin-BLS)
+
+### Input:
+* Bugs
+* OPS
+* Questions (auch konzeptionell)
+
+### Goal / Output:
+* Clarify Questions: Ensure everyone is on the same page about the issues.
+* Understand Bugs: Gain a common understanding of the bugs and their impact.
+* Define Action Items: Determine the next steps and assign clear owners.
+* Assign in GitHub/Confluence: Document action items with assignees in either GitHub Board or Confluence meeting notes.
+
+### GitHub Label:
+* Question
+* Bug
+* Feature
+* OPS
+
+### Links
+* [Board](https://github.com/orgs/openTdataCH/projects/11/views/1?filterQuery=label%3ABug%2CFeature%2CQuestion%2COPS+) / [Issues](https://github.com/openTdataCH/ojp-sdk/issues?q=is%3Aopen+label%3ABug%2CFeature%2CQuestion%2COPS) / [MyIssues](https://github.com/openTdataCH/ojp-sdk/issues?q=author%3A%40me+)
 
 # Process
 
