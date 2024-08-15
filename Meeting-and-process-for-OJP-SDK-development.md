@@ -10,16 +10,8 @@
 * [Reto (BLS)](https://github.com/r3to)
 * [Vasile (SKI+)](https://github.com/vasile)
 * [Andreas (SKI+)](https://github.com/AndreasAtSBB)
+* [Thomas (Mentz)]
 
-tobiaszurbriggen - Overview
-GitHub is where tobiaszurbriggen builds software.
- 
-* Terence (BLS)
-* Reto (BLS)
-* Deniz (BLS)
-* Michael (BLS)
-* Vasile (SKI+)
-* Thomas (Mentz)
 Optional
 * [Flurin](https://github.com/Flurin-BLS)
 
