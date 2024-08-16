@@ -112,4 +112,4 @@
 * Be sure to be as informative as possible, provide a sample request/response if appropriate
 * [Be sure to close your issues](https://github.com/openTdataCH/ojp-sdk/issues/created_by/@me)
 * Please set the labels as desribed [here](https://github.com/openTdataCH/ojp-sdk/issues/labels). Each issues should contain either `Question`, `Bug`, `Feature` or `Ops` and a `prio:X` label.
-* Label `decision-needed` --> will be discussed at the next Bi-Weekly call: Decisions are documented within the ticket, then the label is removed.
+* Label `decision-needed`: Will be discussed at the next Bi-Weekly call. Decisions are documented within the ticket, then the label is removed.
