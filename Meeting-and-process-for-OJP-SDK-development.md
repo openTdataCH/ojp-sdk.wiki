@@ -43,7 +43,7 @@
 
 ### Links
 
-* [Board](https://github.com/orgs/openTdataCH/projects/11/views/1?filterQuery=label%3ABug%2CFeature%2CQuestion%2COPS+) / [Issues](https://github.com/openTdataCH/ojp-sdk/issues?q=is%3Aopen+label%3ABug%2CFeature%2CQuestion%2COPS) / [My Open Issues](https://github.com/openTdataCH/ojp-sdk/issues/created_by/@me)
+* [Board](https://github.com/orgs/openTdataCH/projects/11/views/1?filterQuery=label%3Ablocker%2COPS%2Cbug%2Cquestion+) / [Issues](https://github.com/openTdataCH/ojp-sdk/issues?q=is%3Aopen+label%3ABug%2CFeature%2CQuestion%2COPS) / [My Open Issues](https://github.com/openTdataCH/ojp-sdk/issues/created_by/@me)
 
 ***
 
